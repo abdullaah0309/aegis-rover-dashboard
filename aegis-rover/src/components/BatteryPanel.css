@@ -1,0 +1,58 @@
+.bat-idle, .bat-unsupported {
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 14px; padding: 24px 16px;
+  text-align: center;
+  min-height: 200px;
+}
+.bat-idle-icon { opacity: 0.7; }
+.bat-idle-text { font-size: 12px; color: var(--text-secondary); font-family: var(--font-mono); }
+.bat-error-text { font-size: 13px; color: var(--text-secondary); }
+.bat-error-hint { font-size: 11px; color: var(--text-muted); }
+
+.bat-data { display: flex; flex-direction: column; gap: 16px; }
+
+.bat-visual {
+  display: flex; align-items: center; gap: 6px;
+}
+.bat-body {
+  flex: 1; height: 28px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--border-bright);
+  border-radius: 5px;
+  overflow: hidden;
+  position: relative;
+}
+.bat-fill {
+  height: 100%; border-radius: 4px;
+  transition: width 1s ease, background 0.5s ease;
+}
+.bat-tip {
+  width: 6px; height: 14px;
+  background: var(--border-bright);
+  border-radius: 0 3px 3px 0;
+}
+.bat-pct {
+  font-family: var(--font-display);
+  font-size: 18px; font-weight: 700;
+  min-width: 56px; text-align: right;
+}
+
+.bat-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.bat-stat {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+}
+.bat-stat-label { display: block; font-size: 9px; font-family: var(--font-display); letter-spacing: 0.1em; color: var(--text-muted); margin-bottom: 4px; }
+.bat-stat-value { display: block; font-family: var(--font-mono); font-size: 14px; font-weight: 600; color: var(--text-primary); }
+.bsv-green { color: var(--green) !important; }
+.bsv-yellow { color: var(--yellow) !important; }
+.bsv-cyan { color: var(--cyan) !important; }
+
+.bat-note { font-size: 10px; color: var(--text-muted); font-family: var(--font-mono); }

@@ -1,0 +1,19 @@
+.fi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 14px;
+}
+.fi-item {
+  background: var(--bg-card2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  transition: border-color 0.2s;
+}
+.fi-item:hover { border-color: var(--border-bright); }
+
+.fi-phase { font-size: 9px; font-family: var(--font-display); letter-spacing: 0.15em; margin-bottom: 4px; }
+.fi-title { font-size: 12px; font-weight: 600; color: var(--text-primary); margin-bottom: 10px; font-family: var(--font-body); }
+.fi-list { list-style: none; display: flex; flex-direction: column; gap: 5px; }
+.fi-li { display: flex; align-items: flex-start; gap: 8px; font-size: 11px; color: var(--text-secondary); font-family: var(--font-mono); line-height: 1.4; }
+.fi-bullet { width: 4px; height: 4px; border-radius: 50%; flex-shrink: 0; margin-top: 5px; }

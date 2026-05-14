@@ -1,0 +1,60 @@
+.te-active {
+  display: flex; align-items: center; gap: 14px;
+  padding: 16px;
+  margin-bottom: 14px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.te-icon {
+  width: 44px; height: 44px; flex-shrink: 0;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px; font-weight: 900;
+  font-family: var(--font-display);
+}
+
+.te-info { flex: 1; }
+.te-level { font-size: 20px; font-family: var(--font-display); font-weight: 900; letter-spacing: 0.1em; line-height: 1; margin-bottom: 4px; }
+.te-desc { font-size: 11px; color: var(--text-secondary); font-family: var(--font-mono); }
+
+.te-flash {
+  position: absolute; inset: 0;
+  background: rgba(255,45,85,0.05);
+  animation: flash-crit 0.5s ease infinite;
+  pointer-events: none;
+}
+@keyframes flash-crit { 0%,100%{opacity:0} 50%{opacity:1} }
+
+.te-meter {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 6px; margin-bottom: 14px;
+}
+.te-meter-seg {
+  height: 32px; border-radius: var(--radius);
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.4s ease;
+  cursor: default;
+}
+
+.te-readings {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  gap: 8px; margin-bottom: 14px;
+}
+.te-reading {
+  background: var(--bg-input); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 8px 10px;
+  display: flex; flex-direction: column; gap: 3px;
+}
+.ter-label { font-size: 9px; font-family: var(--font-display); letter-spacing: 0.12em; color: var(--text-muted); }
+.ter-val { font-size: 13px; font-family: var(--font-display); font-weight: 700; }
+
+.te-rules { border-top: 1px solid var(--border); padding-top: 12px; }
+.te-rules-title { font-size: 9px; font-family: var(--font-display); letter-spacing: 0.12em; color: var(--text-muted); margin-bottom: 8px; }
+.te-rule {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 5px 0; border-bottom: 1px solid rgba(255,255,255,0.04);
+  gap: 8px;
+}
+.ter-rule-text { font-size: 10px; color: var(--text-secondary); font-family: var(--font-mono); flex: 1; }
